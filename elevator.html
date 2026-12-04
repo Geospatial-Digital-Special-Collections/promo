@@ -1,0 +1,227 @@
+<!doctype html>
+<html>
+<head>
+  <link rel="stylesheet" href="common/css/reveal.css">
+  <link rel="stylesheet" href="common/css/white.css">
+  <link rel="stylesheet" href="common/css/overrides.css">
+  <script src="common/java/print.js"></script>
+  <title>GDSC - Elevator</title>
+  <meta charset="UTF-8">
+</head>
+<body>
+
+  <div class="reveal">
+    <div class="slides">
+    
+      <!-- ***
+            * Title Slide Branded
+            * -->
+      <section data-transition="fade" data-transition-speed="slow" data-background-image="common/assets/img/WhereAreWeGoingIDSCBG.jpg">
+        <div style="margin-left: 50px !important; font-size: 80%; text-align: left;">
+          <div class="um-template-title" style="text-align: left !important; margin-top: 20px;"><span style="font-size: 3em !important; padding-left: 140px;">GDSC</span><br>&nbsp;&nbsp;<br>Geospatial Digital Special Collections</div>
+          <!-- <div style="margin-top: 42px; margin-bottom: 100px; font-size: 90%; margin-left: 23px; font-style: italic; width: 65%">
+            GDSC <strong>facilitates interdisciplinary research</strong> by<br>streamlining data acquisition, metadata and data harmonization,<br>and format transformations necessary to use <strong>geospatial data</strong><br>in the formulation and investigation of research<br>questions with a geographical component.
+          </div> -->
+          <div style=" margin-top: 30px;"><img src="common/assets/img/UM-idsc.png" style="max-width: 310px; margin-left: -13px;"><br><img src="common/assets/img/UM-library.png" style="max-width: 310px; margin-left: -13px; margin-top: -23px;"></div>
+        </div>
+        <div style="position: absolute; bottom: -110px; right: 40px; overflow-wrap: break-word; line-height: 0.34em; text-align: left;"><img src="common/assets/img/pizzatalks_qr.png" style="max-width: 180px; max-height: 180px;"></div>
+        <div style="position: absolute; top: 20px; left: 0px; overflow-wrap: break-word; line-height: 0.34em; text-align: left;"><img src="common/assets/img/gdsc_color.jpg" style="max-width: 180px; max-height: 180px;"></div>
+      </section>
+
+      <!-- ***
+            * GIS and Special Collections
+            * -->
+      <section data-transition="fade" data-transition-speed="slow" data-background-image="common/assets/img/WhereAreWeGoingIDSCBG.jpg">
+        <div style="margin-left: 50px !important; font-size: 80%; text-align: left;">
+          <div class="um-template-title" style="text-align: left !important; margin-top: -81px;"></div>
+          <div style="max-width: 45%; margin-top: -60px; font-size: 0.9em; margin-left: -60px;">
+            <p>Geospatial data struggle to be Findable, Accessible, Interoperable, and Reusable, or </p><p style="margin-left: 81px;"><strong>FAIR</strong></p><p>This is not to discount decades of work by government agencies and private data aggregators, but GIS data still suffer from:</p>
+            <ul style="font-size: 0.9em; margin-left: 42px;">
+              <li><i>Multiple sources and standards</i></li>
+              <li><i>Difficult harmonization</i></li>
+              <li><i>Repeated curation work</i></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ***
+            * GIS and Special Collections
+            * -->
+      <section data-transition="fade" data-transition-speed="slow">
+          <div style="width: 45%; float: left; margin-left: -100px; display: inline;"><img src="common/assets/img/gdsc_color.jpg" style="max-height: 600px;"></div>
+          <div style="width: 53%; float: right;  display: inline; font-size: 80%; text-align: center;">
+            <div class="um-template-title" style="margin: 0px auto;"><span style="font-size: 2em !important">GDSC</span></div>
+            <div style="max-width: 100%; margin: 0px auto;">
+              <p>Highly curated collections that are findable, accessible, interoperable, and reusable -- <strong>FAIR</strong>.</p>
+              <ul style="font-size: 80%; margin-top: 42px;">
+                <li><i>Container based cloud-native architecture for data as a service</i></li>
+                <li><i>Centrally located metadata store</i></li>
+                <li><i>Reusable structured data packages</i></li>
+                <li><i>Transparent provenance of ETL process</i></li>
+                <li><i>Metadata guided by (geo)DCAT, schema.org, and json-ld</i></li>
+                <li><i>Apache SOLR for discovery layer</i></li>
+                <li><i>Flexible service provision with proven technologies</i></li>
+              </ul>
+            </div>
+          </div>
+        <!-- <div style="position: absolute; bottom: 50px; left: 0px; font-size: 0.8em; line-height: 0.34em; text-align: center;"><img src="common/assets/img/GDSC_QRCode.png" style="max-width: 180px; max-height: 180px;"><br>GDSC catalog</div>
+        <div style="position: absolute; bottom: 50px; right: 0px; font-size: 0.8em; line-height: 0.34em; text-align: center;"><img src="common/assets/img/GDSC_github_QR.png" style="max-width: 180px; max-height: 180px;"><br>GDSC github</div> -->
+      </section>
+
+      <section data-transition="fade" data-transition-speed="slow">
+        <div style="text-align: left !important; margin: 0px auto;">
+          <div class="um-template-title">Basically a Repository?</div>
+        </div>
+        <div style="margin: 0px auto;"><img src="common/assets/img/gdsc_arch.jpg"></div>
+        <div style="margin: 13px auto; font-size: 0.53em; color: #aaa;">stick figure image credit: XKCD <a href="https://xkcd.com/927" style="color: #99e;">https://xkcd.com/927</a></div>
+      </section>
+
+      <!-- <section data-transition="fade" data-transition-speed="slow">
+        <img src="common/assets/img/xkcd_standards_2x.png">
+        <div style="margin: 13px auto; font-size: 0.53em; color: #aaa;">XKCD <a href="https://xkcd.com/927" style="color: #99e;">https://xkcd.com/927</a></div>
+      </section> -->
+
+      <section data-transition="fade" data-transition-speed="slow">
+        <div style="max-Width: 42%; text-align: left !important; float: left; margin-left: 40px;">
+          <div style="position: absolute; top 42px; left: 120px;" class="um-template-title">A Container Based Approach</div>
+          <span style="font-size: 0.7em; display: block; margin-top: 90px;">GDSC system requirements: 
+          <ol style="margin-top: 32px; margin-bottom: 32px;">
+            <li style="margin-bottom: 7px;"><u>Map and data services</u> that can be consumed by humans or machines.</li>
+            <li style="margin-bottom: 7px;"><u>User interfaces</u> for the discovery and consumption of spatial data.</li>
+            <li style="margin-bottom: 7px;"><u>Applications</u> that meet a variety of needs to serve both endpoints for  data services and  interfaces for human users.</li>
+            <li style="margin-bottom: 7px;">Back-end <u>datastore</u> that is sustainable and resilient.</li>
+            <li><u>Management tools</u> for collection building and maintenance.</li>
+          </ol>
+          Built as <strong>docker containers</strong> managed by <strong>Kubernetes</strong> to enable flexibility and scaleability.</span>
+        </div>
+        <div STYLE="max-Width: 50%; float: right; margin-right: 40px; margin-top: -50px;"><img src="common/assets/img/gdsc_implementation_v4.jpg"></div>
+      </section>
+
+
+      <section data-transition="fade" data-transition-speed="slow">
+        <div style="text-align: left !important; margin: 0px auto;">
+          <div class="um-template-title">Flexibility and Scaleability</div>
+        </div>
+        <img class="fragment" data-fragment-index="2" style="max-height: 180px; position: absolute; top: 90px; left: 70px;" src="common/assets/img/gdscfederate3.jpg">
+        <img class="fragment" data-fragment-index="2" style="max-height: 230px;  position: absolute; top: 125px; left: 220px;" src="common/assets/img/gdscfederate2.jpg">
+        <div class="fragment" data-fragment-index="2" style="position: absolute; top: 450px; left: 50px; font-size: 0.8em; text-align: left;">
+          Federated collections<br><span style="font-size: 0.8em"><em>serving other institutional<br>or regional needs</em></span>
+        </div>
+        <img class="fragment" data-fragment-index="2"  style="max-height: 300px; position: absolute; top: 160px; left: 420px;" src="common/assets/img/gdscfederate1.jpg">
+        <img style="max-height: 400px; position: absolute; top: 180px; left: 670px;" src="common/assets/img/gdscscale.jpg">
+        <div class="fragment" data-fragment-index="1" style="position: absolute; top: 420px; right: 20px; font-size: 0.8em; text-align: right;">
+          Decoupled components<br>
+          <span style="font-size: 0.8em"><em>application specific requirements</em></span>
+        </div>
+        <img class="fragment" data-fragment-index="1" style="max-height: 190px; position: absolute; top: 160px; left: 990px;" src="common/assets/img/gdscdecouple1.jpg">
+        <img class="fragment" data-fragment-index="1" style="max-height: 150px;  position: absolute; top: 125px; left: 1130px;" src="common/assets/img/gdscdecouple3.jpg">
+        <img class="fragment" data-fragment-index="1" style="max-height: 120px;  position: absolute; top: 90px; left: 1240px;" src="common/assets/img/gdscdecouple3.jpg">
+      </section>
+
+      <!-- ***
+            * Use Cases DVMT, Harmoni, OHDSI
+            * -->
+      <section data-transition="fade" data-transition-speed="slow" data-background-image="common/assets/img/WhereAreWeGoingIDSCBG.jpg">
+        <div style="margin-left: 50px !important; font-size: 80%; text-align: left;">
+          <div class="um-template-title" style="text-align: left !important; margin-top: -23px; margin-left: -81px;">Use Cases Organized as Collections</div>
+          <div style="max-width: 70%; margin-top: -23px; margin-left: -81px; font-size: 0.7em;">
+            <ul>
+              <li>Displacement Vulnerability Mitigation Tool (Flemming): <a href="https://dvmt.idsc.miami.edu/">https://dvmt.idsc.miami.edu/</a></li>
+              <li>Miami Affordability Project (CCE): <a href="https://map.idsc.miami.edu/">https://map.idsc.miami.edu/</a></li>
+              <li>Land Access for Neighborhood Development (CCE): <a href="https://land.ccs.miami.edu/">https://land.ccs.miami.edu/</a></li>
+              <li>Miami-Dade Climate Reslience (with a subset of Little River Climate Resilience)</li>
+              <li>University of Miami Drone Surveys (including surveys of other parts of MDC)</li>
+              <li>SERDP Munitions Identification (Gleason)</li>
+              <li>Florida Stroke Registry</li>
+              <li>Harmoni (Seixas): <a href="https://harmoni.idsc.miami.edu/">https://harmoni.idsc.miami.edu/</a></li>
+              <li>OHDSI: <a href="https://ohdsi.github.io/GIS/">https://ohdsi.github.io/GIS/</a></li>
+              <li>Natural Resource Management in the Cordillera Huayhuash, Peru (Norris)</li>
+              <li>Others ... including datasets with no collection home</li>
+            </ul>
+          <div class="um-template-title" style="text-align: left !important; margin-top: 42px;">In Development</div>
+          <div style="max-width: 65%; margin-top: -23px;">
+            <ul>
+              <li>IDEAS (Shearer Lab)</li>
+              <li>Allapatah (CUCD)</li>
+              <li>REST-KY (Moloney Lab)</li>
+            </ul>
+          </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ***
+            * Exciting Futures
+            * -->
+      <section data-transition="fade" data-transition-speed="slow" data-background-image="common/assets/img/WhereAreWeGoingIDSCBG.jpg">
+        <div style="margin-left: 50px !important; font-size: 80%; text-align: left;">
+          <div class="um-template-title" style="text-align: left !important; margin-top: -100px; margin-left: -81px;">Exciting Futures</div>
+          <div style="max-width: 70%; margin-left: -81px; font-size: 0.7em;">
+            <ul>
+              <li style="margin-bottom: 23px;"><span style="font-size: 1.1em; font-weight: 600;">Federation of Collections</span><br><em>Adoption and testing of cataloging approach at OGDSI and CoData.</em></li>
+              <li style="margin-bottom: 23px;"><span style="font-size: 1.1em; font-weight: 600;">Spatio-Temporal Harmonization:</span><br><em>Harmonized longitudanal datasets curated at local and global scales (vector and raster).</em></li>
+              <li><span style="font-size: 1.1em; font-weight: 600;">AI and Machine Actionable Metadata:</span><br><em>Croissant representations of ETL technical and administrative metadata.</em></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ***
+            *  Thanks
+            * -->
+      <section data-background-image="common/assets/img/WhereAreWeGoingIDSCBG.jpg">
+        <div style="margin-left: 70px !important; font-size: 80%; text-align: left;">
+          <div class="um-template-title" style="text-align: left !important;">Thanks!</div>
+          <div style="margin-bottom: 100px; font-size: 90%">
+            Timothy B Norris<br>
+            <a href="mailto:tnorris@miami.edu" style="color: black !important;">tnorris@miami.edu</a>
+          </div>
+          <div style="margin-bottom: 200px; width: 350px; font-size: 90%">
+            Coda: data curation is a human activity. There is no way to express gratitude to all of the people who have supported this work.
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </div>
+  <script src="common/java/reveal.js"></script>
+	<script src="common/java/notes.js"></script>
+  <script src="common/java/head.min.js"></script>
+  <script>
+    Reveal.initialize({
+        width: 1366, height: 768, margin: 0.05,
+        controls: true,
+        progress: true,
+        history: true,
+        center: true,
+        mouseWheel: false,
+        loop: false,
+        chart: {
+          defaults: { 
+            global: { 
+              defaultFontSize: 20,
+              title: { fontColor: "#333" }, 
+              legend: {
+                position: "top",
+                labels: { fontColor: "#333" },
+              },
+              tooltips: {
+                labels: { fontColor: "#333" },
+              },
+            }, 
+            scale: { 
+              scaleLabel: { fontColor: "#333" }, 
+              gridLines: { color: "#333", zeroLineColor: "#333" }, 
+              ticks: { fontColor: "#333" }, 
+            } 
+          },
+        },
+        dependencies: [
+            { src: 'common/java/Chart.min.js' },
+            { src: 'common/java/csv2chart.js' }
+        ] 
+    });
+  </script>
+</body>
+</html>
